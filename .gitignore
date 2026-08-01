@@ -1,0 +1,21 @@
+# Java / Maven build output
+Backend/target/
+target/
+*.jar
+
+# Node / Next.js build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
