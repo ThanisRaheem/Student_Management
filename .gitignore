@@ -9,13 +9,12 @@ frontend/.next/
 frontend/out/
 
 # Local environment files
-.env
-.env.local
 .env.*.local
 
 # IDE and operating-system files
 .idea/
-.vscode/
 *.iml
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
